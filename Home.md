@@ -4,8 +4,13 @@
 
 内容源头在主仓库 `content/articles/`；Wiki 只同步 `status: ready` 的文章。
 
-## Articles
+## 文章
 
-- [[我不是在使用 AI 工具，而是在搭建长期工作系统|我不是在使用 AI 工具，而是在搭建长期工作系统]] - 记录如何把 AI 从一次性聊天工具，逐步放进一个有记忆、有流程、有证据、有复盘的个人工作系统。
-- [[为什么 AI 总是失忆？|为什么 AI 总是失忆？]] - 解释为什么 AI 协作经常像从零开始，以及为什么长期协作需要把关键上下文沉淀到聊天窗口之外。
-- [[为什么有了长期工作系统后，AI 写作反而不显 AI 味？|为什么有了长期工作系统后，AI 写作反而不显 AI 味？]] - 记录一次真实观察：当 AI 写作继承了长期上下文、稳定立场、具体经验和审美约束后，文章反而不容易显出常见的 AI 味。
+1. [我不是在使用 AI 工具，而是在搭建长期工作系统](https://github.com/ExDevilLee/ai-work-system/wiki/%E6%88%91%E4%B8%8D%E6%98%AF%E5%9C%A8%E4%BD%BF%E7%94%A8-AI-%E5%B7%A5%E5%85%B7%EF%BC%8C%E8%80%8C%E6%98%AF%E5%9C%A8%E6%90%AD%E5%BB%BA%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F)
+   记录如何把 AI 从一次性聊天工具，逐步放进一个有记忆、有流程、有证据、有复盘的个人工作系统。
+
+2. [为什么 AI 总是失忆？](https://github.com/ExDevilLee/ai-work-system/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88-AI-%E6%80%BB%E6%98%AF%E5%A4%B1%E5%BF%86%EF%BC%9F)
+   解释为什么 AI 协作经常像从零开始，以及为什么长期协作需要把关键上下文沉淀到聊天窗口之外。
+
+3. [为什么有了长期工作系统后，AI 写作反而不显 AI 味？](https://github.com/ExDevilLee/ai-work-system/wiki/%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%86%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%90%8E%EF%BC%8CAI-%E5%86%99%E4%BD%9C%E5%8F%8D%E8%80%8C%E4%B8%8D%E6%98%BE-AI-%E5%91%B3%EF%BC%9F)
+   记录一次真实观察：当 AI 写作继承了长期上下文、稳定立场、具体经验和审美约束后，文章反而不容易显出常见的 AI 味。
