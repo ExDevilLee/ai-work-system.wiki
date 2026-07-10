@@ -20,3 +20,6 @@
 
 5. [从聊天记录到项目规则：一次经验什么时候值得沉淀？](https://github.com/ExDevilLee/ai-work-system/wiki/05-%E4%BB%8E%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%E5%88%B0%E9%A1%B9%E7%9B%AE%E8%A7%84%E5%88%99%EF%BC%9A%E4%B8%80%E6%AC%A1%E7%BB%8F%E9%AA%8C%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E5%80%BC%E5%BE%97%E6%B2%89%E6%B7%80%EF%BC%9F)
    讨论一次真实经验需要经过哪些判断，才值得从临时观察进入项目规则、工作流或自动化脚本。
+
+6. [从提示词到工作流：怎么让 AI 不再每次等你提醒？](https://github.com/ExDevilLee/ai-work-system/wiki/06-%E4%BB%8E%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%88%B0%E5%B7%A5%E4%BD%9C%E6%B5%81%EF%BC%9A%E6%80%8E%E4%B9%88%E8%AE%A9-AI-%E4%B8%8D%E5%86%8D%E6%AF%8F%E6%AC%A1%E7%AD%89%E4%BD%A0%E6%8F%90%E9%86%92%EF%BC%9F)
+   从真实发布链路出发，解释提示词、项目规则、工作流、脚本和持续集成分别解决什么问题，以及哪些判断仍然应该留给人。
