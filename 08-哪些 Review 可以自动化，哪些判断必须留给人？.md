@@ -229,4 +229,8 @@ AI Review 的职责是缩小人工判断范围，而不是替人宣布“一切�
 
 ---
 
+| 上一篇 | 目录 | 下一篇 |
+| --- | --- | --- |
+| [上一篇](https://github.com/ExDevilLee/ai-work-system/wiki/07-%E4%B8%BA%E4%BB%80%E4%B9%88-AI-%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E9%9C%80%E8%A6%81-Review%EF%BC%8C%E8%80%8C%E4%B8%8D%E5%8F%AA%E6%98%AF%E7%94%9F%E6%88%90%EF%BC%9F) | [目录](https://github.com/ExDevilLee/ai-work-system/wiki/Home) | 下一篇：无 |
+
 Source: `content/articles/2026-07-11-why-review-boundaries-matter.md`
