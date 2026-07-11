@@ -26,3 +26,6 @@
 
 7. [为什么 AI 工作系统需要 Review，而不只是生成？](https://github.com/ExDevilLee/ai-work-system/wiki/07-%E4%B8%BA%E4%BB%80%E4%B9%88-AI-%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E9%9C%80%E8%A6%81-Review%EF%BC%8C%E8%80%8C%E4%B8%8D%E5%8F%AA%E6%98%AF%E7%94%9F%E6%88%90%EF%BC%9F)
    从真实写作和发布链路出发，解释为什么任务执行完成不等于结果可以接受，以及自动检查、AI 审阅和人工判断应该如何分工。
+
+8. [哪些 Review 可以自动化，哪些判断必须留给人？](https://github.com/ExDevilLee/ai-work-system/wiki/08-%E5%93%AA%E4%BA%9B-Review-%E5%8F%AF%E4%BB%A5%E8%87%AA%E5%8A%A8%E5%8C%96%EF%BC%8C%E5%93%AA%E4%BA%9B%E5%88%A4%E6%96%AD%E5%BF%85%E9%A1%BB%E7%95%99%E7%BB%99%E4%BA%BA%EF%BC%9F)
+   从自动检查、AI 审阅和人工判断三个层次出发，讨论 Review 的自动化边界，以及如何让人只出现在真正需要决策的位置。
