@@ -38,3 +38,6 @@
 
 11. [为什么长期工作系统需要清理，而不是只需要积累？](https://github.com/ExDevilLee/ai-work-system/wiki/11-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E9%9C%80%E8%A6%81%E6%B8%85%E7%90%86%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E5%8F%AA%E9%9C%80%E8%A6%81%E7%A7%AF%E7%B4%AF%EF%BC%9F)
    长期工作系统不仅需要记住经验，也需要更新、合并、降级和删除过期内容，避免旧信息继续影响 AI 与人的判断。
+
+12. [一个不会从零开始的 AI 助手，实际能帮我做什么？](https://github.com/ExDevilLee/ai-work-system/wiki/12-%E4%B8%80%E4%B8%AA%E4%B8%8D%E4%BC%9A%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84-AI-%E5%8A%A9%E6%89%8B%EF%BC%8C%E5%AE%9E%E9%99%85%E8%83%BD%E5%B8%AE%E6%88%91%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F)
+   通过一次完整的文章创作和跨平台发布过程，说明拥有外部记忆、工作流、验证和恢复机制的 AI 助手，如何让长期任务不再每次从零开始。
