@@ -35,3 +35,6 @@
 
 10. [怎么判断一套长期 AI 工作系统，是真的有帮助，而不是让流程变得更复杂？](https://github.com/ExDevilLee/ai-work-system/wiki/10-%E6%80%8E%E4%B9%88%E5%88%A4%E6%96%AD%E4%B8%80%E5%A5%97%E9%95%BF%E6%9C%9F-AI-%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%EF%BC%8C%E6%98%AF%E7%9C%9F%E7%9A%84%E6%9C%89%E5%B8%AE%E5%8A%A9%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E8%AE%A9%E6%B5%81%E7%A8%8B%E5%8F%98%E5%BE%97%E6%9B%B4%E5%A4%8D%E6%9D%82%EF%BC%9F)
    从真实工作中的减负信号和复杂化信号出发，讨论如何判断一套长期 AI 工作系统是否真的创造了价值，以及什么时候应该删掉不再有用的机制。
+
+11. [为什么长期工作系统需要清理，而不是只需要积累？](https://github.com/ExDevilLee/ai-work-system/wiki/11-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E9%9C%80%E8%A6%81%E6%B8%85%E7%90%86%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E5%8F%AA%E9%9C%80%E8%A6%81%E7%A7%AF%E7%B4%AF%EF%BC%9F)
+   长期工作系统不仅需要记住经验，也需要更新、合并、降级和删除过期内容，避免旧信息继续影响 AI 与人的判断。
