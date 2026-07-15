@@ -41,3 +41,6 @@
 
 12. [一个不会从零开始的 AI 助手，实际能帮我做什么？](https://github.com/ExDevilLee/ai-work-system/wiki/12-%E4%B8%80%E4%B8%AA%E4%B8%8D%E4%BC%9A%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84-AI-%E5%8A%A9%E6%89%8B%EF%BC%8C%E5%AE%9E%E9%99%85%E8%83%BD%E5%B8%AE%E6%88%91%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F)
    通过一次完整的文章创作和跨平台发布过程，说明拥有外部记忆、工作流、验证和恢复机制的 AI 助手，如何让长期任务不再每次从零开始。
+
+13. [有了长期工作系统，还需要每次给 AI 写很长的提示词吗？](https://github.com/ExDevilLee/ai-work-system/wiki/13-%E6%9C%89%E4%BA%86%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%EF%BC%8C%E8%BF%98%E9%9C%80%E8%A6%81%E6%AF%8F%E6%AC%A1%E7%BB%99-AI-%E5%86%99%E5%BE%88%E9%95%BF%E7%9A%84%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%90%97%EF%BC%9F)
+   长期工作系统能够承载项目背景、稳定规则和已有状态，此时提示词不必反复搬运全部上下文，而应更专注于当前目标、变化、临时约束和需要人决定的问题。
