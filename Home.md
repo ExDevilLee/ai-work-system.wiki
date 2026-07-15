@@ -44,3 +44,6 @@
 
 13. [有了长期工作系统，还需要每次给 AI 写很长的提示词吗？](https://github.com/ExDevilLee/ai-work-system/wiki/13-%E6%9C%89%E4%BA%86%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%EF%BC%8C%E8%BF%98%E9%9C%80%E8%A6%81%E6%AF%8F%E6%AC%A1%E7%BB%99-AI-%E5%86%99%E5%BE%88%E9%95%BF%E7%9A%84%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%90%97%EF%BC%9F)
    长期工作系统能够承载项目背景、稳定规则和已有状态，此时提示词不必反复搬运全部上下文，而应更专注于当前目标、变化、临时约束和需要人决定的问题。
+
+14. [哪些工作值得进入长期 AI 系统，哪些只适合临时聊一次？](https://github.com/ExDevilLee/ai-work-system/wiki/14-%E5%93%AA%E4%BA%9B%E5%B7%A5%E4%BD%9C%E5%80%BC%E5%BE%97%E8%BF%9B%E5%85%A5%E9%95%BF%E6%9C%9F-AI-%E7%B3%BB%E7%BB%9F%EF%BC%8C%E5%93%AA%E4%BA%9B%E5%8F%AA%E9%80%82%E5%90%88%E4%B8%B4%E6%97%B6%E8%81%8A%E4%B8%80%E6%AC%A1%EF%BC%9F)
+   不是所有 AI 对话都值得系统化。通过重复频率、前后连续性、错误成本和维护成本，可以判断一项工作更适合临时对话、复用模板、项目状态还是长期系统。
