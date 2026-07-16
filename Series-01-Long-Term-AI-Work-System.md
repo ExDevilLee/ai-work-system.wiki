@@ -1,0 +1,49 @@
+<!-- generated:series-index -->
+# 长期 AI 工作系统
+
+从一次性 AI 聊天，走向有记忆、有流程、有证据、有复盘的长期协作系统。
+
+1. [我不是在使用 AI 工具，而是在搭建长期工作系统](https://github.com/ExDevilLee/ai-work-system/wiki/01-%E6%88%91%E4%B8%8D%E6%98%AF%E5%9C%A8%E4%BD%BF%E7%94%A8-AI-%E5%B7%A5%E5%85%B7%EF%BC%8C%E8%80%8C%E6%98%AF%E5%9C%A8%E6%90%AD%E5%BB%BA%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F)
+   记录如何把 AI 从一次性聊天工具，逐步放进一个有记忆、有流程、有证据、有复盘的个人工作系统。
+
+2. [为什么 AI 总是失忆？](https://github.com/ExDevilLee/ai-work-system/wiki/02-%E4%B8%BA%E4%BB%80%E4%B9%88-AI-%E6%80%BB%E6%98%AF%E5%A4%B1%E5%BF%86%EF%BC%9F)
+   解释为什么 AI 协作经常像从零开始，以及为什么长期协作需要把关键上下文沉淀到聊天窗口之外。
+
+3. [为什么有了长期工作系统后，AI 写作反而不显 AI 味？](https://github.com/ExDevilLee/ai-work-system/wiki/03-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%9C%89%E4%BA%86%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E5%90%8E%EF%BC%8CAI-%E5%86%99%E4%BD%9C%E5%8F%8D%E8%80%8C%E4%B8%8D%E6%98%BE-AI-%E5%91%B3%EF%BC%9F)
+   记录一次真实观察：当 AI 写作继承了长期上下文、稳定立场、具体经验和审美约束后，文章反而不容易显出常见的 AI 味。
+
+4. [如果要给 AI 建一个最小可用的项目记忆系统，先写哪些文件？](https://github.com/ExDevilLee/ai-work-system/wiki/04-%E5%A6%82%E6%9E%9C%E8%A6%81%E7%BB%99-AI-%E5%BB%BA%E4%B8%80%E4%B8%AA%E6%9C%80%E5%B0%8F%E5%8F%AF%E7%94%A8%E7%9A%84%E9%A1%B9%E7%9B%AE%E8%AE%B0%E5%BF%86%E7%B3%BB%E7%BB%9F%EF%BC%8C%E5%85%88%E5%86%99%E5%93%AA%E4%BA%9B%E6%96%87%E4%BB%B6%EF%BC%9F)
+   从真实协作出发，拆解一个最小可用的项目记忆系统应该先解决什么问题，以及 README、AGENTS.md、状态记录和发布规则分别承担什么职责。
+
+5. [从聊天记录到项目规则：一次经验什么时候值得沉淀？](https://github.com/ExDevilLee/ai-work-system/wiki/05-%E4%BB%8E%E8%81%8A%E5%A4%A9%E8%AE%B0%E5%BD%95%E5%88%B0%E9%A1%B9%E7%9B%AE%E8%A7%84%E5%88%99%EF%BC%9A%E4%B8%80%E6%AC%A1%E7%BB%8F%E9%AA%8C%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E5%80%BC%E5%BE%97%E6%B2%89%E6%B7%80%EF%BC%9F)
+   讨论一次真实经验需要经过哪些判断，才值得从临时观察进入项目规则、工作流或自动化脚本。
+
+6. [从提示词到工作流：怎么让 AI 不再每次等你提醒？](https://github.com/ExDevilLee/ai-work-system/wiki/06-%E4%BB%8E%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%88%B0%E5%B7%A5%E4%BD%9C%E6%B5%81%EF%BC%9A%E6%80%8E%E4%B9%88%E8%AE%A9-AI-%E4%B8%8D%E5%86%8D%E6%AF%8F%E6%AC%A1%E7%AD%89%E4%BD%A0%E6%8F%90%E9%86%92%EF%BC%9F)
+   从真实发布链路出发，解释提示词、项目规则、工作流、脚本和持续集成分别解决什么问题，以及哪些判断仍然应该留给人。
+
+7. [为什么 AI 工作系统需要 Review，而不只是生成？](https://github.com/ExDevilLee/ai-work-system/wiki/07-%E4%B8%BA%E4%BB%80%E4%B9%88-AI-%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E9%9C%80%E8%A6%81-Review%EF%BC%8C%E8%80%8C%E4%B8%8D%E5%8F%AA%E6%98%AF%E7%94%9F%E6%88%90%EF%BC%9F)
+   从真实写作和发布链路出发，解释为什么任务执行完成不等于结果可以接受，以及自动检查、AI 审阅和人工判断应该如何分工。
+
+8. [哪些 Review 可以自动化，哪些判断必须留给人？](https://github.com/ExDevilLee/ai-work-system/wiki/08-%E5%93%AA%E4%BA%9B-Review-%E5%8F%AF%E4%BB%A5%E8%87%AA%E5%8A%A8%E5%8C%96%EF%BC%8C%E5%93%AA%E4%BA%9B%E5%88%A4%E6%96%AD%E5%BF%85%E9%A1%BB%E7%95%99%E7%BB%99%E4%BA%BA%EF%BC%9F)
+   从自动检查、AI 审阅和人工判断三个层次出发，讨论 Review 的自动化边界，以及如何让人只出现在真正需要决策的位置。
+
+9. [当 AI 成为长期协作者，人真正需要做的工作还剩下什么？](https://github.com/ExDevilLee/ai-work-system/wiki/09-%E5%BD%93-AI-%E6%88%90%E4%B8%BA%E9%95%BF%E6%9C%9F%E5%8D%8F%E4%BD%9C%E8%80%85%EF%BC%8C%E4%BA%BA%E7%9C%9F%E6%AD%A3%E9%9C%80%E8%A6%81%E5%81%9A%E7%9A%84%E5%B7%A5%E4%BD%9C%E8%BF%98%E5%89%A9%E4%B8%8B%E4%BB%80%E4%B9%88%EF%BC%9F)
+   当重复执行和固定检查逐渐交给系统，人并不是退出工作，而是把精力转向目标、背景、边界、例外和责任。
+
+10. [怎么判断一套长期 AI 工作系统，是真的有帮助，而不是让流程变得更复杂？](https://github.com/ExDevilLee/ai-work-system/wiki/10-%E6%80%8E%E4%B9%88%E5%88%A4%E6%96%AD%E4%B8%80%E5%A5%97%E9%95%BF%E6%9C%9F-AI-%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%EF%BC%8C%E6%98%AF%E7%9C%9F%E7%9A%84%E6%9C%89%E5%B8%AE%E5%8A%A9%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E8%AE%A9%E6%B5%81%E7%A8%8B%E5%8F%98%E5%BE%97%E6%9B%B4%E5%A4%8D%E6%9D%82%EF%BC%9F)
+   从真实工作中的减负信号和复杂化信号出发，讨论如何判断一套长期 AI 工作系统是否真的创造了价值，以及什么时候应该删掉不再有用的机制。
+
+11. [为什么长期工作系统需要清理，而不是只需要积累？](https://github.com/ExDevilLee/ai-work-system/wiki/11-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E9%9C%80%E8%A6%81%E6%B8%85%E7%90%86%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E5%8F%AA%E9%9C%80%E8%A6%81%E7%A7%AF%E7%B4%AF%EF%BC%9F)
+   长期工作系统不仅需要记住经验，也需要更新、合并、降级和删除过期内容，避免旧信息继续影响 AI 与人的判断。
+
+12. [一个不会从零开始的 AI 助手，实际能帮我做什么？](https://github.com/ExDevilLee/ai-work-system/wiki/12-%E4%B8%80%E4%B8%AA%E4%B8%8D%E4%BC%9A%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84-AI-%E5%8A%A9%E6%89%8B%EF%BC%8C%E5%AE%9E%E9%99%85%E8%83%BD%E5%B8%AE%E6%88%91%E5%81%9A%E4%BB%80%E4%B9%88%EF%BC%9F)
+   通过一次完整的文章创作和跨平台发布过程，说明拥有外部记忆、工作流、验证和恢复机制的 AI 助手，如何让长期任务不再每次从零开始。
+
+13. [有了长期工作系统，还需要每次给 AI 写很长的提示词吗？](https://github.com/ExDevilLee/ai-work-system/wiki/13-%E6%9C%89%E4%BA%86%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%EF%BC%8C%E8%BF%98%E9%9C%80%E8%A6%81%E6%AF%8F%E6%AC%A1%E7%BB%99-AI-%E5%86%99%E5%BE%88%E9%95%BF%E7%9A%84%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%90%97%EF%BC%9F)
+   长期工作系统能够承载项目背景、稳定规则和已有状态，此时提示词不必反复搬运全部上下文，而应更专注于当前目标、变化、临时约束和需要人决定的问题。
+
+14. [哪些工作值得进入长期 AI 系统，哪些只适合临时聊一次？](https://github.com/ExDevilLee/ai-work-system/wiki/14-%E5%93%AA%E4%BA%9B%E5%B7%A5%E4%BD%9C%E5%80%BC%E5%BE%97%E8%BF%9B%E5%85%A5%E9%95%BF%E6%9C%9F-AI-%E7%B3%BB%E7%BB%9F%EF%BC%8C%E5%93%AA%E4%BA%9B%E5%8F%AA%E9%80%82%E5%90%88%E4%B8%B4%E6%97%B6%E8%81%8A%E4%B8%80%E6%AC%A1%EF%BC%9F)
+   不是所有 AI 对话都值得系统化。通过重复频率、前后连续性、错误成本和维护成本，可以判断一项工作更适合临时对话、复用模板、项目状态还是长期系统。
+
+15. [当 AI 越来越了解你的工作，哪些信息不应该进入系统？](https://github.com/ExDevilLee/ai-work-system/wiki/15-%E5%BD%93-AI-%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BA%86%E8%A7%A3%E4%BD%A0%E7%9A%84%E5%B7%A5%E4%BD%9C%EF%BC%8C%E5%93%AA%E4%BA%9B%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%BA%94%E8%AF%A5%E8%BF%9B%E5%85%A5%E7%B3%BB%E7%BB%9F%EF%BC%9F)
+   长期 AI 工作系统不是知道得越多越好。密码、token 和一次性验证码不应进入系统；敏感材料只提供完成任务所需的最小部分；长期事实、临时上下文和公开内容也应该分层管理。

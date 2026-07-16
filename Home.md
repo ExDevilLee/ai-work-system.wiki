@@ -4,7 +4,11 @@
 
 内容源头在主仓库 `content/articles/`；Wiki 只同步 `status: ready` 的文章。
 
-## 文章
+## 系列文章
+
+### [长期 AI 工作系统](https://github.com/ExDevilLee/ai-work-system/wiki/Series-01-Long-Term-AI-Work-System)
+
+从一次性 AI 聊天，走向有记忆、有流程、有证据、有复盘的长期协作系统。
 
 1. [我不是在使用 AI 工具，而是在搭建长期工作系统](https://github.com/ExDevilLee/ai-work-system/wiki/01-%E6%88%91%E4%B8%8D%E6%98%AF%E5%9C%A8%E4%BD%BF%E7%94%A8-AI-%E5%B7%A5%E5%85%B7%EF%BC%8C%E8%80%8C%E6%98%AF%E5%9C%A8%E6%90%AD%E5%BB%BA%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F)
    记录如何把 AI 从一次性聊天工具，逐步放进一个有记忆、有流程、有证据、有复盘的个人工作系统。
