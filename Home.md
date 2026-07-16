@@ -29,7 +29,7 @@
    从真实发布链路出发，解释提示词、项目规则、工作流、脚本和持续集成分别解决什么问题，以及哪些判断仍然应该留给人。
 
 7. [为什么 AI 工作系统需要 Review，而不只是生成？](https://github.com/ExDevilLee/ai-work-system/wiki/07-%E4%B8%BA%E4%BB%80%E4%B9%88-AI-%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E9%9C%80%E8%A6%81-Review%EF%BC%8C%E8%80%8C%E4%B8%8D%E5%8F%AA%E6%98%AF%E7%94%9F%E6%88%90%EF%BC%9F)
-   从真实写作和发布链路出发，解释为什么任务执行完成不等于结果可以接受，以及自动检查、AI 审阅和人工判断应该如何分工。
+   从真实写作和发布链路出发，解释为什么任务执行完成不等于结果可以接受，以及证据和 Review 如何构成完整闭环。
 
 8. [哪些 Review 可以自动化，哪些判断必须留给人？](https://github.com/ExDevilLee/ai-work-system/wiki/08-%E5%93%AA%E4%BA%9B-Review-%E5%8F%AF%E4%BB%A5%E8%87%AA%E5%8A%A8%E5%8C%96%EF%BC%8C%E5%93%AA%E4%BA%9B%E5%88%A4%E6%96%AD%E5%BF%85%E9%A1%BB%E7%95%99%E7%BB%99%E4%BA%BA%EF%BC%9F)
    从自动检查、AI 审阅和人工判断三个层次出发，讨论 Review 的自动化边界，以及如何让人只出现在真正需要决策的位置。
@@ -38,7 +38,7 @@
    当重复执行和固定检查逐渐交给系统，人并不是退出工作，而是把精力转向目标、背景、边界、例外和责任。
 
 10. [怎么判断一套长期 AI 工作系统，是真的有帮助，而不是让流程变得更复杂？](https://github.com/ExDevilLee/ai-work-system/wiki/10-%E6%80%8E%E4%B9%88%E5%88%A4%E6%96%AD%E4%B8%80%E5%A5%97%E9%95%BF%E6%9C%9F-AI-%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%EF%BC%8C%E6%98%AF%E7%9C%9F%E7%9A%84%E6%9C%89%E5%B8%AE%E5%8A%A9%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E8%AE%A9%E6%B5%81%E7%A8%8B%E5%8F%98%E5%BE%97%E6%9B%B4%E5%A4%8D%E6%9D%82%EF%BC%9F)
-   从真实工作中的减负信号和复杂化信号出发，讨论如何判断一套长期 AI 工作系统是否真的创造了价值，以及什么时候应该删掉不再有用的机制。
+   从真实工作中的减负信号和复杂化信号出发，讨论如何观察一套长期 AI 工作系统是否真的创造了价值。
 
 11. [为什么长期工作系统需要清理，而不是只需要积累？](https://github.com/ExDevilLee/ai-work-system/wiki/11-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%95%BF%E6%9C%9F%E5%B7%A5%E4%BD%9C%E7%B3%BB%E7%BB%9F%E9%9C%80%E8%A6%81%E6%B8%85%E7%90%86%EF%BC%8C%E8%80%8C%E4%B8%8D%E6%98%AF%E5%8F%AA%E9%9C%80%E8%A6%81%E7%A7%AF%E7%B4%AF%EF%BC%9F)
    长期工作系统不仅需要记住经验，也需要更新、合并、降级和删除过期内容，避免旧信息继续影响 AI 与人的判断。
