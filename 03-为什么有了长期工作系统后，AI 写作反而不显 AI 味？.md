@@ -177,4 +177,4 @@ AI 写作不显 AI 味，还有一个原因是长期 review。
 | --- | --- | --- |
 | [上一篇](https://github.com/ExDevilLee/ai-work-system/wiki/02-%E4%B8%BA%E4%BB%80%E4%B9%88-AI-%E6%80%BB%E6%98%AF%E5%A4%B1%E5%BF%86%EF%BC%9F) | [目录](https://github.com/ExDevilLee/ai-work-system/wiki/Series-01-Long-Term-AI-Work-System) | [下一篇](https://github.com/ExDevilLee/ai-work-system/wiki/04-%E5%A6%82%E6%9E%9C%E8%A6%81%E7%BB%99-AI-%E5%BB%BA%E4%B8%80%E4%B8%AA%E6%9C%80%E5%B0%8F%E5%8F%AF%E7%94%A8%E7%9A%84%E9%A1%B9%E7%9B%AE%E8%AE%B0%E5%BF%86%E7%B3%BB%E7%BB%9F%EF%BC%8C%E5%85%88%E5%86%99%E5%93%AA%E4%BA%9B%E6%96%87%E4%BB%B6%EF%BC%9F) |
 
-Source: `content/articles/2026-07-08-why-ai-writing-feels-human.md`
+Source: `content/articles/long-term-ai-work-system/2026-07-08-why-ai-writing-feels-human.md`

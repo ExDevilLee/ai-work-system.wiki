@@ -185,4 +185,4 @@ Review 不只是给当前结果打勾，它还在帮助下一次任务减少同�
 | --- | --- | --- |
 | [上一篇](https://github.com/ExDevilLee/ai-work-system/wiki/06-%E4%BB%8E%E6%8F%90%E7%A4%BA%E8%AF%8D%E5%88%B0%E5%B7%A5%E4%BD%9C%E6%B5%81%EF%BC%9A%E6%80%8E%E4%B9%88%E8%AE%A9-AI-%E4%B8%8D%E5%86%8D%E6%AF%8F%E6%AC%A1%E7%AD%89%E4%BD%A0%E6%8F%90%E9%86%92%EF%BC%9F) | [目录](https://github.com/ExDevilLee/ai-work-system/wiki/Series-01-Long-Term-AI-Work-System) | [下一篇](https://github.com/ExDevilLee/ai-work-system/wiki/08-%E5%93%AA%E4%BA%9B-Review-%E5%8F%AF%E4%BB%A5%E8%87%AA%E5%8A%A8%E5%8C%96%EF%BC%8C%E5%93%AA%E4%BA%9B%E5%88%A4%E6%96%AD%E5%BF%85%E9%A1%BB%E7%95%99%E7%BB%99%E4%BA%BA%EF%BC%9F) |
 
-Source: `content/articles/2026-07-11-why-ai-work-systems-need-review.md`
+Source: `content/articles/long-term-ai-work-system/2026-07-11-why-ai-work-systems-need-review.md`
