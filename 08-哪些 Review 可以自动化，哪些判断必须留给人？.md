@@ -123,7 +123,7 @@ AI Review 的职责是缩小人工判断范围，而不是替人宣布“一切�
 
 把这三类 Review 放在一起看，它们的分工边界会更直观：
 
-![自动检查、AI Review 和人工判断分别承担规则检查、上下文审阅和价值决策](https://raw.githubusercontent.com/ExDevilLee/ai-work-system/main/content/articles/images/08/review-responsibility-boundaries.png)
+![自动检查、AI Review 和人工判断分别承担规则检查、上下文审阅和价值决策](https://raw.githubusercontent.com/ExDevilLee/ai-work-system/main/content/articles/long-term-ai-work-system/images/08/review-responsibility-boundaries.png)
 
 标准越明确，越适合自动化；越接近价值取舍，越需要人。
 
