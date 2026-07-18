@@ -54,3 +54,10 @@
 
 15. [当 AI 越来越了解你的工作，哪些信息不应该进入系统？](https://github.com/ExDevilLee/ai-work-system/wiki/15-%E5%BD%93-AI-%E8%B6%8A%E6%9D%A5%E8%B6%8A%E4%BA%86%E8%A7%A3%E4%BD%A0%E7%9A%84%E5%B7%A5%E4%BD%9C%EF%BC%8C%E5%93%AA%E4%BA%9B%E4%BF%A1%E6%81%AF%E4%B8%8D%E5%BA%94%E8%AF%A5%E8%BF%9B%E5%85%A5%E7%B3%BB%E7%BB%9F%EF%BC%9F)
    长期 AI 工作系统不是知道得越多越好。密码、token 和一次性验证码不应进入系统；敏感材料只提供完成任务所需的最小部分；长期事实、临时上下文和公开内容也应该分层管理。
+
+### [AI 长期记忆实战](https://github.com/ExDevilLee/ai-work-system/wiki/Series-02-Practical-AI-Memory)
+
+用经过本地验证的 POC，逐步搭建可分层、可检索、可治理、可恢复的 AI 长期记忆系统。
+
+1. [只用文件夹和 Markdown，怎么搭一个最小可用的三层 AI 记忆系统？](https://github.com/ExDevilLee/ai-work-system/wiki/16-%E5%8F%AA%E7%94%A8%E6%96%87%E4%BB%B6%E5%A4%B9%E5%92%8C-Markdown%EF%BC%8C%E6%80%8E%E4%B9%88%E6%90%AD%E4%B8%80%E4%B8%AA%E6%9C%80%E5%B0%8F%E5%8F%AF%E7%94%A8%E7%9A%84%E4%B8%89%E5%B1%82-AI-%E8%AE%B0%E5%BF%86%E7%B3%BB%E7%BB%9F%EF%BC%9F)
+   通过 18 次正式实验和 6 次探索性模型对照，验证只用文件夹与 Markdown 把当前状态、稳定记忆和可索引资料分开，能否减少 AI 为单一任务读取的项目文本。
