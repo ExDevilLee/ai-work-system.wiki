@@ -305,6 +305,6 @@ Win11 复现又暴露了几类真实的跨平台问题：
 
 | 上一篇 | 目录 | 下一篇 |
 | --- | --- | --- |
-| 无 | [目录](https://github.com/ExDevilLee/ai-work-system/wiki/Series-02-Practical-AI-Memory) | 无 |
+| 无 | [目录](https://github.com/ExDevilLee/ai-work-system/wiki/Series-02-Practical-AI-Memory) | [下一篇](https://github.com/ExDevilLee/ai-work-system/wiki/17-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E9%87%8C%EF%BC%8C%E5%93%AA%E4%BA%9B%E4%BF%A1%E6%81%AF%E5%BA%94%E8%AF%A5%E5%B8%B8%E9%A9%BB%EF%BC%8C%E5%93%AA%E4%BA%9B%E5%BA%94%E8%AF%A5%E6%8C%89%E9%9C%80%E8%AF%BB%E5%8F%96%EF%BC%9F) |
 
 Source: `content/articles/practical-ai-memory/2026-07-17-three-layer-ai-memory-system.md`
