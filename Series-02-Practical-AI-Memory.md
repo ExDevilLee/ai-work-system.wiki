@@ -8,3 +8,6 @@
 
 2. [长期记忆里，哪些信息应该常驻，哪些应该按需读取？](https://github.com/ExDevilLee/ai-work-system/wiki/17-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E9%87%8C%EF%BC%8C%E5%93%AA%E4%BA%9B%E4%BF%A1%E6%81%AF%E5%BA%94%E8%AF%A5%E5%B8%B8%E9%A9%BB%EF%BC%8C%E5%93%AA%E4%BA%9B%E5%BA%94%E8%AF%A5%E6%8C%89%E9%9C%80%E8%AF%BB%E5%8F%96%EF%BC%9F)
    通过 macOS 与 Win11 共 72 次正式实验，对比全部常驻、选择性常驻和仅索引三种策略，分析变化频率、遗漏后果、检索成本与维护风险怎样共同决定信息应该放在哪里。
+
+3. [一条临时经验，什么时候值得成为长期记忆？](https://github.com/ExDevilLee/ai-work-system/wiki/18-%E4%B8%80%E6%9D%A1%E4%B8%B4%E6%97%B6%E7%BB%8F%E9%AA%8C%EF%BC%8C%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E5%80%BC%E5%BE%97%E6%88%90%E4%B8%BA%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%EF%BC%9F)
+   通过 macOS 与 Win11 上各 45 次正式运行，对比直接晋升、规则门禁和分阶段人工门禁，观察一次成功、冲突、过期与敏感记录怎样被错误写成长期记忆。
