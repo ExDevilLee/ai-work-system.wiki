@@ -11,3 +11,6 @@
 
 3. [一条临时经验，什么时候值得成为长期记忆？](https://github.com/ExDevilLee/ai-work-system/wiki/18-%E4%B8%80%E6%9D%A1%E4%B8%B4%E6%97%B6%E7%BB%8F%E9%AA%8C%EF%BC%8C%E4%BB%80%E4%B9%88%E6%97%B6%E5%80%99%E5%80%BC%E5%BE%97%E6%88%90%E4%B8%BA%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%EF%BC%9F)
    通过 macOS 与 Win11 上各 45 次正式运行，对比直接晋升、规则门禁和分阶段人工门禁，观察一次成功、冲突、过期与敏感记录怎样被错误写成长期记忆。
+
+4. [长期记忆发生冲突或过期时，应该替代、降级还是删除？](https://github.com/ExDevilLee/ai-work-system/wiki/19-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E5%8F%91%E7%94%9F%E5%86%B2%E7%AA%81%E6%88%96%E8%BF%87%E6%9C%9F%E6%97%B6%EF%BC%8C%E5%BA%94%E8%AF%A5%E6%9B%BF%E4%BB%A3%E3%80%81%E9%99%8D%E7%BA%A7%E8%BF%98%E6%98%AF%E5%88%A0%E9%99%A4%EF%BC%9F)
+   通过 macOS 与 Win11 共 90 次正式运行，对比只追加、最新记录优先和显式生命周期治理，观察长期记忆面对冲突、过期、替代、范围收窄和紧急撤销时怎样退出当前行动。
