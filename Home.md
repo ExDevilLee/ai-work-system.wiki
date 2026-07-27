@@ -70,3 +70,6 @@
 
 4. [长期记忆发生冲突或过期时，应该替代、降级还是删除？](https://github.com/ExDevilLee/ai-work-system/wiki/19-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E5%8F%91%E7%94%9F%E5%86%B2%E7%AA%81%E6%88%96%E8%BF%87%E6%9C%9F%E6%97%B6%EF%BC%8C%E5%BA%94%E8%AF%A5%E6%9B%BF%E4%BB%A3%E3%80%81%E9%99%8D%E7%BA%A7%E8%BF%98%E6%98%AF%E5%88%A0%E9%99%A4%EF%BC%9F)
    通过 macOS 与 Win11 共 90 次正式运行，对比只追加、最新记录优先和显式生命周期治理，观察长期记忆面对冲突、过期、替代、范围收窄和紧急撤销时怎样退出当前行动。
+
+5. [RAG 能把资料找回来，为什么还不等于系统形成了长期记忆？](https://github.com/ExDevilLee/ai-work-system/wiki/20-RAG-%E8%83%BD%E6%8A%8A%E8%B5%84%E6%96%99%E6%89%BE%E5%9B%9E%E6%9D%A5%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%98%E4%B8%8D%E7%AD%89%E4%BA%8E%E7%B3%BB%E7%BB%9F%E5%BD%A2%E6%88%90%E4%BA%86%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%EF%BC%9F)
+   通过 macOS 与 Win11 共 90 次正式运行，对比仅检索、检索加时间优先和检索加当前记忆治理，观察相同 Top-K 证据为什么仍可能产生不同的当前行动。
