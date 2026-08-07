@@ -379,6 +379,6 @@ RAG 能让 AI 不必把全部资料塞进上下文，也能让答案回到可追
 
 | 上一篇 | 目录 | 下一篇 |
 | --- | --- | --- |
-| [上一篇](https://github.com/ExDevilLee/ai-work-system/wiki/19-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E5%8F%91%E7%94%9F%E5%86%B2%E7%AA%81%E6%88%96%E8%BF%87%E6%9C%9F%E6%97%B6%EF%BC%8C%E5%BA%94%E8%AF%A5%E6%9B%BF%E4%BB%A3%E3%80%81%E9%99%8D%E7%BA%A7%E8%BF%98%E6%98%AF%E5%88%A0%E9%99%A4%EF%BC%9F) | [目录](https://github.com/ExDevilLee/ai-work-system/wiki/Series-02-Practical-AI-Memory) | 无 |
+| [上一篇](https://github.com/ExDevilLee/ai-work-system/wiki/19-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E5%8F%91%E7%94%9F%E5%86%B2%E7%AA%81%E6%88%96%E8%BF%87%E6%9C%9F%E6%97%B6%EF%BC%8C%E5%BA%94%E8%AF%A5%E6%9B%BF%E4%BB%A3%E3%80%81%E9%99%8D%E7%BA%A7%E8%BF%98%E6%98%AF%E5%88%A0%E9%99%A4%EF%BC%9F) | [目录](https://github.com/ExDevilLee/ai-work-system/wiki/Series-02-Practical-AI-Memory) | [下一篇](https://github.com/ExDevilLee/ai-work-system/wiki/21-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E9%9C%80%E8%A6%81%E4%B8%80%E5%BC%A0%E2%80%9C%E5%BD%93%E5%89%8D%E8%AE%B0%E5%BF%86%E5%9C%B0%E5%9B%BE%E2%80%9D%EF%BC%8C%E8%80%8C%E4%B8%8D%E5%BA%94%E5%8F%AA%E8%97%8F%E5%9C%A8%E6%96%87%E4%BB%B6%E5%92%8C%E7%B4%A2%E5%BC%95%E9%87%8C%EF%BC%9F) |
 
 Source: `content/articles/practical-ai-memory/2026-07-27-why-rag-is-not-long-term-memory.md`

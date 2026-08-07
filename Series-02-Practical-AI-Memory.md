@@ -17,3 +17,6 @@
 
 5. [RAG 能把资料找回来，为什么还不等于系统形成了长期记忆？](https://github.com/ExDevilLee/ai-work-system/wiki/20-RAG-%E8%83%BD%E6%8A%8A%E8%B5%84%E6%96%99%E6%89%BE%E5%9B%9E%E6%9D%A5%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%98%E4%B8%8D%E7%AD%89%E4%BA%8E%E7%B3%BB%E7%BB%9F%E5%BD%A2%E6%88%90%E4%BA%86%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%EF%BC%9F)
    通过 macOS 与 Win11 共 90 次正式运行，以及 macOS 上用第二个模型配置补做的 36 次对照，对比仅检索、检索加时间优先和检索加当前记忆治理，观察相同 Top-K 证据为什么仍可能产生不同的当前行动，并检验当前记忆治理的收益是否跨模型成立。
+
+6. [为什么长期记忆需要一张“当前记忆地图”，而不应只藏在文件和索引里？](https://github.com/ExDevilLee/ai-work-system/wiki/21-%E4%B8%BA%E4%BB%80%E4%B9%88%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E9%9C%80%E8%A6%81%E4%B8%80%E5%BC%A0%E2%80%9C%E5%BD%93%E5%89%8D%E8%AE%B0%E5%BF%86%E5%9C%B0%E5%9B%BE%E2%80%9D%EF%BC%8C%E8%80%8C%E4%B8%8D%E5%BA%94%E5%8F%AA%E8%97%8F%E5%9C%A8%E6%96%87%E4%BB%B6%E5%92%8C%E7%B4%A2%E5%BC%95%E9%87%8C%EF%BC%9F)
+   通过 macOS 上两个模型配置共 90 次正式 Agent 运行，验证当前记忆地图能否在不复制原始资料的前提下，显式表达状态、范围、关系和来源；实验没有证明地图让答案更准确或更快，但说明了它真正应该解决的治理问题；从本篇起验证策略改为 macOS 双模型对比（强力配置加快速配置）。
