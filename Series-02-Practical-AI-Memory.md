@@ -23,3 +23,6 @@
 
 7. [长期记忆越来越多，怎样发现覆盖缺口和待治理事项？](https://github.com/ExDevilLee/ai-work-system/wiki/22-%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%E8%B6%8A%E6%9D%A5%E8%B6%8A%E5%A4%9A%EF%BC%8C%E6%80%8E%E6%A0%B7%E5%8F%91%E7%8E%B0%E8%A6%86%E7%9B%96%E7%BC%BA%E5%8F%A3%E5%92%8C%E5%BE%85%E6%B2%BB%E7%90%86%E4%BA%8B%E9%A1%B9%EF%BC%9F)
    通过 macOS 上两组独立执行的 90 次正式运行，检验轻量覆盖治理投影能否帮助 Agent 发现覆盖缺口、逾期审查和未决治理项；实验没有证明投影让小型合成任务更准确，但验证了治理信号可以从事实源确定性派生并完整回链，也划清了不能自动处置的边界。
+
+8. [AI 记忆恢复：复制文件为什么不够？](https://github.com/ExDevilLee/ai-work-system/wiki/23-AI-%E8%AE%B0%E5%BF%86%E6%81%A2%E5%A4%8D%EF%BC%9A%E5%A4%8D%E5%88%B6%E6%96%87%E4%BB%B6%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E5%A4%9F%EF%BC%9F)
+   通过 macOS 上两组 session 请求配置各 18 格 Pilot（共 36 格），检验完整性校验、冲突停机、恢复后验证和 Human Gate 能否被编码为可审计的恢复资格链。最终产物 36/36 通过机械门禁；只读 Review 分别覆盖 9 格抽查和 18 格全量。过程还捕获了评分词法耦合与条件可见性违规，因此本文支持的是协议可执行性，不是真实备份可靠性或模型优劣。
