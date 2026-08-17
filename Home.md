@@ -82,3 +82,6 @@
 
 8. [AI 记忆恢复：复制文件为什么不够？](https://github.com/ExDevilLee/ai-work-system/wiki/23-AI-%E8%AE%B0%E5%BF%86%E6%81%A2%E5%A4%8D%EF%BC%9A%E5%A4%8D%E5%88%B6%E6%96%87%E4%BB%B6%E4%B8%BA%E4%BB%80%E4%B9%88%E4%B8%8D%E5%A4%9F%EF%BC%9F)
    通过 macOS 上两组 session 请求配置各 18 格 Pilot（共 36 格），检验完整性校验、冲突停机、恢复后验证和 Human Gate 能否被编码为可审计的恢复资格链。最终产物 36/36 通过机械门禁；只读 Review 分别覆盖 9 格抽查和 18 格全量。过程还捕获了评分词法耦合与条件可见性违规，因此本文支持的是协议可执行性，不是真实备份可靠性或模型优劣。
+
+9. [AI 不只要记住事实：规则、Skill 和工作流怎样成为长期记忆？](https://github.com/ExDevilLee/ai-work-system/wiki/24-AI-%E4%B8%8D%E5%8F%AA%E8%A6%81%E8%AE%B0%E4%BD%8F%E4%BA%8B%E5%AE%9E%EF%BC%9A%E8%A7%84%E5%88%99%E3%80%81Skill-%E5%92%8C%E5%B7%A5%E4%BD%9C%E6%B5%81%E6%80%8E%E6%A0%B7%E6%88%90%E4%B8%BA%E9%95%BF%E6%9C%9F%E8%AE%B0%E5%BF%86%EF%BC%9F)
+   通过 macOS 上两组模型配置的合成重复任务 Pilot，对比 prompt-only、guide-assisted 和 skill-workflow 三种条件。实验没有得到稳定的载体优劣排序：一组配置首轮分别通过 8/15、13/15、7/15，独立变体为 12/15、15/15、15/15；第二组配置在相同 Pilot-01 任务上三条件均为 15/15。结果支持把范围、来源、失败停止、Human Gate 和禁止自动晋升视为程序性记忆的核心边界，而不是把更重的载体本身当成效果证据。
